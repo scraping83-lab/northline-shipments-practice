@@ -1,0 +1,43 @@
+tracking,carrier,service,status,weight_kg,date
+NLX-7003,NLX,express,in transit,15.3,Mar 6
+NLX-7006,TRK,freight,pending,41.2,Mar 2
+NLX-7009,NLX,standard,in transit,29.9,Mar 4
+NLX-7012,PDQ,standard,delivered,44.1,Mar 6
+NLX-7015,TRK,freight,delivered,56.6,Mar 3
+NLX-7018,PDQ,freight,pending,32.2,Mar 5
+NLX-7021,TRK,standard,in transit,32.8,Mar 4
+NLX-7024,NLX,freight,delivered,55.8,Mar 4
+NLX-7027,NLX,freight,delivered,64.3,Mar 6
+NLX-7030,NLX,express,pending,10.5,Mar 4
+NLX-7033,NLX,express,in transit,40,Mar 8
+NLX-7036,NLX,standard,in transit,5.2,Mar 2
+NLX-7039,PDQ,freight,delivered,55.3,Mar 2
+NLX-7042,PDQ,standard,pending,6.5,Mar 8
+NLX-7045,PDQ,express,pending,24.2,Mar 2
+NLX-7048,PDQ,standard,delivered,29.7,Mar 4
+NLX-7051,TRK,standard,pending,32.4,Mar 3
+NLX-7054,PDQ,freight,pending,57.1,Mar 3
+NLX-7057,TRK,freight,delivered,50.6,Mar 5
+NLX-7060,TRK,standard,in transit,20,Mar 8
+NLX-7063,TRK,express,in transit,4.2,Mar 5
+NLX-7066,PDQ,freight,pending,40.2,Mar 7
+NLX-7069,PDQ,freight,in transit,45.1,Mar 3
+NLX-7072,NLX,standard,delivered,25.1,Mar 5
+NLX-7075,NLX,standard,delivered,21.4,Mar 5
+NLX-7078,NLX,freight,in transit,52,Mar 7
+NLX-7081,TRK,standard,pending,10.7,Mar 3
+NLX-7084,TRK,express,delivered,27.1,Mar 9
+NLX-7087,PDQ,express,in transit,43.7,Mar 2
+NLX-7090,NLX,standard,pending,26.7,Mar 4
+NLX-7093,NLX,freight,in transit,50.2,Mar 3
+NLX-7096,TRK,standard,pending,23.2,Mar 7
+NLX-7099,PDQ,standard,in transit,30.8,Mar 4
+NLX-7102,TRK,express,delivered,38.5,Mar 3
+NLX-7105,TRK,freight,in transit,41.3,Mar 6
+NLX-7108,TRK,express,delivered,36,Mar 3
+NLX-7111,PDQ,freight,delivered,48.4,Mar 9
+NLX-7114,PDQ,standard,delivered,40.7,Mar 5
+NLX-7117,TRK,express,in transit,21.5,Mar 2
+NLX-7120,TRK,freight,pending,61.6,Mar 2
+NLX-7123,PDQ,freight,in transit,38.2,Mar 7
+NLX-7126,NLX,freight,delivered,37.4,Mar 4

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title</title>
+<style>
+  body { font-family: Inter, Arial, sans-serif; background: #F3F5F7; color: #1F2A30; margin: 0; padding: 2.5rem 1rem; }
+  main { max-width: 70rem; margin: 0 auto; }
+  h1 { font-weight: 600; margin: 0 0 0.25rem; font-size: 22px; }
+  .lead { color: #5E6B73; margin: 0 0 1.25rem; font-size: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 1.25rem; }
+  .kpi { background: #FFFFFF; border: 1px solid #E1E5E9; border-radius: 12px; padding: 14px 18px; }
+  .kpi .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #6B7780; }
+  .kpi .value { font-size: 28px; font-weight: 700; margin-top: 2px; }
+  .toolbar { display: flex; gap: 8px; margin-bottom: 10px; }
+  .toolbar button { border: 1px solid #C9D1D8; background: #FFFFFF; border-radius: 999px; padding: 5px 13px; font: inherit; font-size: 13px; cursor: pointer; color: #3B4A52; }
+  .toolbar button.on { background: #1F5E4A; border-color: #1F5E4A; color: #FFFFFF; }
+  table { width: 100%; border-collapse: collapse; background: #FFFFFF; border: 1px solid #E1E5E9; border-radius: 12px; overflow: hidden; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #EDF0F2; }
+  th { background: #FAFBFC; cursor: pointer; user-select: none; font-weight: 600; color: #3B4A52; white-space: nowrap; }
+  th::after { content: " \2195"; color: #A9B3BA; font-size: 11px; }
+  tr:last-child td { border-bottom: 0; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .badge { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 9px; }
+  .delivered { background: #E3F3EC; color: #1F5E4A; }
+  .in-transit { background: #E4EEF9; color: #1F5E9E; }
+  .pending { background: #FBEBDD; color: #A4531B; }
+</style>
+</head>
+<body>
+<main>
+$body
+</main>
+<script>
+  function sortTable(key, asNumber) {
+    const table = document.querySelector('table');
+    const body = table.tBodies[0];
+    Array.from(body.rows).sort((a, b) => {
+      const x = a.dataset[key], y = b.dataset[key];
+      return asNumber ? Number(x) - Number(y) : x.localeCompare(y);
+    }).forEach((row) => body.appendChild(row));
+  }
+  document.querySelectorAll('th').forEach((th) => th.onclick = () => sortTable(th.dataset.key, th.dataset.key === 'weight'));
+  const buttons = document.querySelectorAll('.toolbar button');
+  buttons.forEach((button) => {
+    button.onclick = () => {
+      buttons.forEach((other) => other.classList.toggle('on', other === button));
+      const status = button.dataset.status;
+      document.querySelectorAll('table tbody tr').forEach((row) => {
+        row.style.display = status === 'all' || row.dataset.status === status ? '' : 'none';
+      });
+    };
+  });
+</script>
+</body>
+</html>
