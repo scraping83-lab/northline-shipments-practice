@@ -41,6 +41,6 @@ NLX-7117,TRK,express,in transit,21.5,Mar 2
 NLX-7120,TRK,freight,pending,61.6,Mar 2
 NLX-7123,PDQ,freight,in transit,38.2,Mar 7
 NLX-7126,NLX,freight,delivered,37.4,Mar 4
-NLX-7003,PDQ,standard,in transit,12.4,Mar 12
-NLX-9102,NLX,express,delivered,190,Mar 12
-NLX-9103,XYZ,standard,pending,8.2,Mar 12
+NLX-9101,PDQ,standard,in transit,12.4,Mar 12
+NLX-9102,NLX,express,delivered,19,Mar 12
+NLX-9103,TRK,standard,pending,8.2,Mar 12
